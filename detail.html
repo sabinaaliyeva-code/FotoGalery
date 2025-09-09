@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Detail Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="CSS/responsive.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+  <header></header>
+
+  <main>
+    <h2 class="detail-title">Photos title goes here</h2>
+    <div class="detail-container">
+      <div class="detail-image">
+        <img id="product-img" src="" alt="Product Title">
+      </div>
+        <div class="detail-info">
+        <h2 id="product-title"></h2>
+          <button id="download-btn" class="download-btn">Download</button>
+         <p><strong>Dimension:</strong> <span id="product-dimension"></span>
+          <strong>Format:</strong> <span id="product-format"></span></p>
+          <h3><strong>License</strong></h3>
+          <span id="product-license"></span>
+          <h3><strong>Tags</strong></h3>
+          <span id="product-tags"></span>
+      </div>
+    </div>
+    <div class="slider-container">
+        <div class="slider-header">
+            <div class="slider-left">Photos</div>
+            <div class="slider-right" id="page-info">Page 1 of 1</div>
+        </div>
+        <div class="cards-grid" id="cards-grid">
+        </div>
+        <div class="slider-footer">
+            <button id="prev-btn">Previous</button>
+            <div class="page-buttons" id="page-buttons"></div>
+            <button id="next-btn">Next</button>
+        </div>
+    </div>
+  </main>
+
+  <footer></footer>
+  <script type="module" src="js/detail.js"></script>
+  <script type="module" src="JS/header.js"></script>
+  <script type="module"  src="JS/slider.js"></script>
+   
+</body>
+</html>
